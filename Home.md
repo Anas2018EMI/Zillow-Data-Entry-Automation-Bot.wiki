@@ -8,5 +8,5 @@ But first, you need to create a new form in Google Forms.
 
 2. Add 3 questions to the form, make all questions "short-answer":
 
-[[https://github.com/Anas2018EMI/Zillow-Data-Entry-Automation-Bot/2020-08-25_15-20-27-e452a75ff00354982fbac16869f59e1d.png]]
-![Form](https://github.com/Anas2018EMI/Zillow-Data-Entry-Automation-Bot/2020-08-25_15-20-27-e452a75ff00354982fbac16869f59e1d.png)
+[[https://github.com/Anas2018EMI/Zillow-Data-Entry-Automation-Bot/blob/main/2020-08-25_15-20-27-e452a75ff00354982fbac16869f59e1d.png]]
+![Form](https://github.com/Anas2018EMI/Zillow-Data-Entry-Automation-Bot/blob/main/2020-08-25_15-20-27-e452a75ff00354982fbac16869f59e1d.png)
