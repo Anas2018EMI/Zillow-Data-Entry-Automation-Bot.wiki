@@ -21,3 +21,5 @@ But first, you need to create a new form in Google Forms.
 6. Install the corresponding web driver for your Chrome Browser version and paste its path in the code.
 
 7. Paste your user agent of your HTTP header (you can find that in this website).
+
+8. Run the script and enjoy! 😁️
